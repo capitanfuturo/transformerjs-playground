@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Emotion Recognition</title>
+  <style>
+    body {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      background: #f8f8f8;
+      font-family: sans-serif;
+    }
+    .container {
+      position: relative;
+      display: inline-block;
+    }
+    video {
+      border: 2px solid #333;
+      width: 480px;
+      height: 360px;
+    }
+    canvas {
+      position: absolute;
+      top: 0;
+      left: 0;
+    }
+    #status {
+      margin-top: 12px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <h2>🎭 Face Emotion Recognition</h2>
+  <div class="container">
+    <video id="webcam" autoplay muted></video>
+    <canvas id="snapshot" width="320" height="240" style="display:none;"></canvas>
+  </div>
+  <p id="status">Loading models...</p>
+
+  <script type="module" src="index.js"></script>
+</body>
+</html>
